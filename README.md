@@ -22,7 +22,7 @@ Security research across web2 and web3 — deterministic analysis, fork-sim PoCs
 
 - **REXTOR** — agent-native audit methodology ("the audit is the product"): gate-enforced, function-level security review across web2 + web3, dogfooded in live hunts
 - **[solana-security-audit](https://github.com/rz1989s/solana-security-audit)** — 🥇 1st Place Superteam Security Bounty (1st of 116 submissions) · 14 protocols audited, 13 findings · Anchor CPI return-data spoofing (CVSS 7.5) fixed upstream
-- **[rextor-audit](https://github.com/rextorsec/rextor-audit)** — "audits are point-in-time, code is continuous": every PR touching money-code becomes an audit event — fork-sim PoCs, verdicts anchored on-chain (Solidity/Foundry)
+- **[rextor-audit](https://github.com/rextorsec/rextor-audit)** — "audits are point-in-time, code is continuous": every PR touching money-code becomes an audit event with an on-chain verdict — attested across Tempo, HyperEVM & Solana, ERC-8004 agent identity on Ethereum mainnet (agentId 50891 · feedback 95/100) · live at [rextoraudit.com](https://www.rextoraudit.com)
 - **[rector-arena](https://github.com/RECTOR-LABS/rector-arena)** — Damn Vulnerable Agent Wallets: open-source exploit battery red-teaming agent-wallet policy engines on a NEAR mainnet fork + hardened reference wallet
 - **[solana-cpi-safety-skill](https://github.com/RECTOR-LABS/solana-cpi-safety-skill)** — CPI hardening skill covering the return-data spoofing exploit class · 🥇 1st of 329 (Superteam Brasil) · published on npm
 - **[conatus](https://github.com/RECTOR-LABS/conatus)** — autonomous on-chain AI audit agent (ERC-8004 identity) · 🥇 Grand Champion, Mantle Turing Test Hackathon 2026
