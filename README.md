@@ -8,7 +8,7 @@
 
 <div align="center">
 
-Security researcher and AI-agent builder. I break Solana programs and red-team AI-agent wallets — founder of [RECTOR LABS](https://github.com/RECTOR-LABS), active bug-bounty hunter, and operator of a production fleet of 60+ Discord alert bots running since 2024. Previously a Grand Champion at the Mantle Turing Test Hackathon 2026 and 1st-place winner of the Superteam Security Bounty against 116 submissions. My work spans autonomous audit agents, ZK privacy protocols, and the tooling that keeps AI agents safe on-chain.
+Security researcher and AI-agent builder. I break Solana programs and red-team AI-agent wallets — founder of [RECTOR LABS](https://github.com/RECTOR-LABS), active bug-bounty hunter, and operator of a fleet of production Discord alert bots running since 2024. Previously a Grand Champion at the Mantle Turing Test Hackathon 2026 and 1st-place winner of the Superteam Security Bounty against 116 submissions. My work spans autonomous audit agents, ZK privacy protocols, and the tooling that keeps AI agents safe on-chain.
 
 To learn more about me and my work, visit [rectorspace.com](https://rectorspace.com).
 
@@ -40,7 +40,7 @@ Building the infrastructure layer for autonomous agents — from package ecosyst
 
 - **[spoor](https://github.com/RECTOR-LABS/spoor)** — autonomous DFIR agent driving SANS SIFT tools via MCP + LangGraph, hash-chained audit trail
 - **[claude-code-statusline](https://github.com/rz1989s/claude-code-statusline)** — featured in Awesome Claude Code · own Homebrew tap ([rz1989s/homebrew-tap](https://github.com/rz1989s/homebrew-tap))
-- 60+ production Discord alert bots (2024–present), being productized into a white-label alert-broadcast platform.
+- A fleet of production Discord alert bots (2024–present), being productized into a white-label alert-broadcast platform.
 
 ---
 
@@ -59,13 +59,14 @@ Building the infrastructure layer for autonomous agents — from package ecosyst
 | ----- | ----- | ------ |
 | Mantle Turing Test Hackathon 2026 | [conatus](https://github.com/RECTOR-LABS/conatus) | 🥇 Grand Champion |
 | Superteam Security Bounty | [solana-security-audit](https://github.com/rz1989s/solana-security-audit) | 🥇 1st of 116 submissions |
-| Superteam Brasil × ZeroClaw | [solana-cpi-safety-skill](https://github.com/RECTOR-LABS/solana-cpi-safety-skill) | 🥇 1st of 329 |
+| Superteam Brasil bounty | [solana-cpi-safety-skill](https://github.com/RECTOR-LABS/solana-cpi-safety-skill) | 🥇 1st of 329 |
 | MonkeDAO Cypherpunk Track | [web3-deal-discovery-nft-coupons](https://github.com/RECTOR-LABS/web3-deal-discovery-nft-coupons) | 🥇 1st Place |
 | Superteam Brasil × ZeroClaw DePIN | [palinurus](https://github.com/RECTOR-LABS/palinurus) | sponsored entry · published on crates.io |
 | Stellar Hacks: Real-World ZK | [auspex](https://github.com/RECTOR-LABS/auspex) | ZK proof-of-solvency on Stellar |
 | Frontier Hackathon 2026 | [kami](https://github.com/RECTOR-LABS/kami) | Kamino DeFi copilot (Eitherway Track) |
 | DoraHacks CROO Agent Hackathon 2026 | [praeco](https://github.com/RECTOR-LABS/praeco) | launch-kit agent on CROO Agent Protocol |
-| Colosseum Cypherpunk Hackathon 2025 | [mevrebels-protocol](https://github.com/RECTOR-LABS/mevrebels-protocol) + security/MPC/real-time tracks + Nosana Builders Challenge | multi-track participation |
+| Superteam Cypherpunk Hackathon 2025 | [mevrebels-protocol](https://github.com/RECTOR-LABS/mevrebels-protocol) | DAO-governed MEV on Solana |
+| Nosana Builders Challenge 102 | [nosana-agents-102](https://github.com/RECTOR-LABS/nosana-agents-102) | DevFlow AI — MCP + Mastra agents, deployed on Nosana |
 | OJK-Ekraf Infinity Hackathon 2025 | [ojk-ekraf-hackathon](https://github.com/RECTOR-LABS/ojk-ekraf-hackathon) (KaryaChain) | blockchain IP rights for creative economy |
 
 ---
