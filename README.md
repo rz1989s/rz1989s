@@ -1,14 +1,14 @@
 ![Rector Banner](rector-banner.png)
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=14F195&center=true&vCenter=true&width=800&height=70&lines=Solana+Security+Researcher;AI-Agent+Engineer+%26+Auditor;Mantle+Turing+Test+Grand+Champion;Building+agent-native+infra" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=14F195&center=true&vCenter=true&width=800&height=70&lines=Web2+%26+Web3+Security+Researcher;AI-Agent+Engineer+%26+Auditor;Mantle+Turing+Test+Grand+Champion;Building+agent-native+infra" alt="Typing SVG" />
 </div>
 
 ---
 
 <div align="center">
 
-Security researcher and AI-agent builder. I break Solana programs and red-team AI-agent wallets — founder of [RECTOR LABS](https://github.com/RECTOR-LABS), active bug-bounty hunter, and operator of a fleet of production Discord alert bots running since 2024. Grand Champion at the Mantle Turing Test Hackathon 2026 ($17.5K double win), 1st of 116 in the Superteam Security Bounty, and 35th of 186 whitehats in Immunefi's ENS audit competition — $54K+ in prizes & grants to date. My work spans autonomous audit agents, ZK privacy protocols, and the tooling that keeps AI agents safe on-chain.
+Security researcher and AI-agent builder. I break smart contracts (Solana & EVM) and red-team AI-agent wallets — founder of [RECTOR LABS](https://github.com/RECTOR-LABS), bug-bounty hunter across web2 and web3, and operator of a fleet of production Discord alert bots running since 2024. Grand Champion at the Mantle Turing Test Hackathon 2026 ($17.5K double win), 1st of 116 in the Superteam Security Bounty, and 35th of 186 whitehats in Immunefi's ENS audit competition — $54K+ in prizes & grants to date. My work spans autonomous audit agents, ZK privacy protocols, and the tooling that keeps AI agents safe on-chain.
 
 To learn more about me and my work, visit [rectorspace.com](https://rectorspace.com).
 
@@ -18,10 +18,11 @@ To learn more about me and my work, visit [rectorspace.com](https://rectorspace.
 
 ## 🔒 Security Research
 
-Breaking Solana programs with deterministic analysis, fork-sim PoCs, and findings that get fixed upstream.
+Security research across web2 and web3 — deterministic analysis, fork-sim PoCs, and findings that get fixed upstream.
 
+- **REXTOR** — agent-native audit methodology ("the audit is the product"): gate-enforced, function-level security review across web2 + web3, dogfooded in live hunts
 - **[solana-security-audit](https://github.com/rz1989s/solana-security-audit)** — 🥇 1st Place Superteam Security Bounty (1st of 116 submissions) · 14 protocols audited, 13 findings · Anchor CPI return-data spoofing (CVSS 7.5) fixed upstream
-- **[rextor-audit](https://github.com/rextorsec/rextor-audit)** — continuous smart-contract auditing for every PR: deterministic analysis, fork-sim PoCs, verdicts anchored on-chain
+- **[rextor-audit](https://github.com/rextorsec/rextor-audit)** — "audits are point-in-time, code is continuous": every PR touching money-code becomes an audit event — fork-sim PoCs, verdicts anchored on-chain (Solidity/Foundry)
 - **[rector-arena](https://github.com/RECTOR-LABS/rector-arena)** — Damn Vulnerable Agent Wallets: open-source exploit battery red-teaming agent-wallet policy engines on a NEAR mainnet fork + hardened reference wallet
 - **[solana-cpi-safety-skill](https://github.com/RECTOR-LABS/solana-cpi-safety-skill)** — CPI hardening skill covering the return-data spoofing exploit class · 🥇 1st of 329 (Superteam Brasil) · published on npm
 - **[conatus](https://github.com/RECTOR-LABS/conatus)** — autonomous on-chain AI audit agent (ERC-8004 identity) · 🥇 Grand Champion, Mantle Turing Test Hackathon 2026
