@@ -1,7 +1,7 @@
 ![Rector Banner](rector-banner.png)
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=14F195&center=true&vCenter=true&width=800&height=70&lines=Solana+Security+Researcher;AI-Agent+Engineer+%26+Auditor;Grand+Champion+%E2%80%94+Mantle+Turing+Test+2026;Building+agent-native+infrastructure" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=14F195&center=true&vCenter=true&width=800&height=70&lines=Solana+Security+Researcher;AI-Agent+Engineer+%26+Auditor;Mantle+Turing+Test+Grand+Champion;Building+agent-native+infra" alt="Typing SVG" />
 </div>
 
 ---
