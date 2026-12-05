@@ -8,7 +8,7 @@
 
 <div align="center">
 
-Security researcher and AI-agent builder. I break Solana programs and red-team AI-agent wallets — founder of [RECTOR LABS](https://github.com/RECTOR-LABS), active bug-bounty hunter, and operator of a fleet of production Discord alert bots running since 2024. Previously a Grand Champion at the Mantle Turing Test Hackathon 2026 and 1st-place winner of the Superteam Security Bounty against 116 submissions. My work spans autonomous audit agents, ZK privacy protocols, and the tooling that keeps AI agents safe on-chain.
+Security researcher and AI-agent builder. I break Solana programs and red-team AI-agent wallets — founder of [RECTOR LABS](https://github.com/RECTOR-LABS), active bug-bounty hunter, and operator of a fleet of production Discord alert bots running since 2024. Grand Champion at the Mantle Turing Test Hackathon 2026 ($17.5K double win), 1st of 116 in the Superteam Security Bounty, and 35th of 186 whitehats in Immunefi's ENS audit competition — $54K+ in prizes & grants to date. My work spans autonomous audit agents, ZK privacy protocols, and the tooling that keeps AI agents safe on-chain.
 
 To learn more about me and my work, visit [rectorspace.com](https://rectorspace.com).
 
@@ -55,19 +55,26 @@ Building the infrastructure layer for autonomous agents — from package ecosyst
 
 ## 🏆 Competitive Record
 
+15 funded placements across hackathons, bounties, and grants — **$54K+ total**. Full ledger on [rectorspace.com](https://rectorspace.com).
+
 | Event | Entry | Result |
 | ----- | ----- | ------ |
-| Mantle Turing Test Hackathon 2026 | [conatus](https://github.com/RECTOR-LABS/conatus) | 🥇 Grand Champion |
-| Superteam Security Bounty | [solana-security-audit](https://github.com/rz1989s/solana-security-audit) | 🥇 1st of 116 submissions |
-| Superteam Brasil bounty | [solana-cpi-safety-skill](https://github.com/RECTOR-LABS/solana-cpi-safety-skill) | 🥇 1st of 329 |
-| MonkeDAO Cypherpunk Track | [web3-deal-discovery-nft-coupons](https://github.com/RECTOR-LABS/web3-deal-discovery-nft-coupons) | 🥇 1st Place |
-| Superteam Brasil × ZeroClaw DePIN | [palinurus](https://github.com/RECTOR-LABS/palinurus) | sponsored entry · published on crates.io |
-| Stellar Hacks: Real-World ZK | [auspex](https://github.com/RECTOR-LABS/auspex) | ZK proof-of-solvency on Stellar |
-| Frontier Hackathon 2026 | [kami](https://github.com/RECTOR-LABS/kami) | Kamino DeFi copilot (Eitherway Track) |
-| DoraHacks CROO Agent Hackathon 2026 | [praeco](https://github.com/RECTOR-LABS/praeco) | launch-kit agent on CROO Agent Protocol |
-| Superteam Cypherpunk Hackathon 2025 | [mevrebels-protocol](https://github.com/RECTOR-LABS/mevrebels-protocol) | DAO-governed MEV on Solana |
-| Nosana Builders Challenge 102 | [nosana-agents-102](https://github.com/RECTOR-LABS/nosana-agents-102) | DevFlow AI — MCP + Mastra agents, deployed on Nosana |
-| OJK-Ekraf Infinity Hackathon 2025 | [ojk-ekraf-hackathon](https://github.com/RECTOR-LABS/ojk-ekraf-hackathon) (KaryaChain) | blockchain IP rights for creative economy |
+| Immunefi ENS Audit Competition | [ENS Manager & Explorer](https://immunefi.com/audit-competition/audit-competition-ens/leaderboard/) | 35th of 186 whitehats · 3 valid findings (1 Critical) |
+| Mantle Turing Test Hackathon 2026 | [conatus](https://github.com/RECTOR-LABS/conatus) | 🥇 Grand Champion · $9K + 🏆 Best Dev Tool Track · $8.5K |
+| Solana Audit Subsidy Program — Cohort V | [sip-protocol](https://github.com/sip-protocol/sip-protocol) | ✅ $6K audit subsidy |
+| Superteam Indonesia grant (Solana Foundation) | [sip-protocol](https://github.com/sip-protocol/sip-protocol) | ✅ $10K grant |
+| Narrative Detection & Idea Generation | [solis](https://github.com/RECTOR-LABS/solis) | 🥇 1st · $2K |
+| Solana Graveyard Hackathon (Torque track) | [sip-protocol](https://github.com/sip-protocol/sip-protocol) | 🥇 1st |
+| Zypherpunk Hackathon | [sip-protocol](https://github.com/sip-protocol/sip-protocol) | 🏆 Winner across 3 tracks · $6.5K |
+| Adrena × Autonom Competition | [adrena-agent-arena](https://github.com/RECTOR-LABS/adrena-agent-arena) | 🥈 2nd · $1.5K |
+| Xandeum pNodes Analytics | [pnode-pulse](https://github.com/RECTOR-LABS/pnode-pulse) | 🥉 3rd · $1K |
+| MonkeDAO Cypherpunk | [web3-deal-discovery-nft-coupons](https://github.com/RECTOR-LABS/web3-deal-discovery-nft-coupons) | 🥇 1st · $5K + NFT |
+| Garuda Spark (Superteam Indonesia) | [openbudget-id](https://github.com/RECTOR-LABS/openbudget-id) | 🥈 2nd · $1.5K |
+| Saros SDK Guide Challenge | [saros-docs](https://github.com/rz1989s/saros-docs) | 🥇 1st |
+| Superteam Security Bounty | [solana-security-audit](https://github.com/rz1989s/solana-security-audit) | 🥇 1st of 116 · $1.5K |
+| Ship skills for Solana AI Kit (Superteam Brasil) | [solana-cpi-safety-skill](https://github.com/RECTOR-LABS/solana-cpi-safety-skill) | 🥇 1st of 329 |
+
+Also shipped entries: [palinurus](https://github.com/RECTOR-LABS/palinurus) (Superteam Brasil × ZeroClaw DePIN · on crates.io) · [auspex](https://github.com/RECTOR-LABS/auspex) (Stellar Hacks: Real-World ZK) · [kami](https://github.com/RECTOR-LABS/kami) (Frontier Hackathon 2026) · [praeco](https://github.com/RECTOR-LABS/praeco) (DoraHacks CROO Agent Hackathon) · [mevrebels-protocol](https://github.com/RECTOR-LABS/mevrebels-protocol) (Superteam Cypherpunk 2025) · [nosana-agents-102](https://github.com/RECTOR-LABS/nosana-agents-102) (Nosana Builders Challenge 102) · [ojk-ekraf-hackathon](https://github.com/RECTOR-LABS/ojk-ekraf-hackathon) (OJK-Ekraf Infinity 2025)
 
 ---
 
