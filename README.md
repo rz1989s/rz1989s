@@ -97,7 +97,7 @@ Also shipped entries: [palinurus](https://github.com/RECTOR-LABS/palinurus) (Sup
 
 ---
 
-## 🌐 Connect
+## 🌐 Connect.
 
 <div align="center">
 
